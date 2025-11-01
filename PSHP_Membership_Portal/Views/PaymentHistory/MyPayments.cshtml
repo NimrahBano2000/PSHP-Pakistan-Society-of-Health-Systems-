@@ -1,0 +1,96 @@
+﻿@using PSHP_Membership_Portal.Models.Payment
+@model PSHP_Membership_Portal.Models.ViewModels.PaymentHistoryViewModel
+
+<div class="container mt-4">
+    <h2>My Payment History</h2>
+
+    <div class="card">
+        <div class="card-body">
+            @if (Model.Payments.Any())
+            {
+                <div class="table-responsive">
+                    <table class="table table-striped">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Order #</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var payment in Model.Payments)
+                            {
+                                <tr>
+                                    <td>@payment.CreatedDate.ToString("dd MMM yyyy")</td>
+                                    <td>@payment.OrderNumber</td>
+                                    <td>Rs. @payment.Amount.ToString("N0")</td>
+                                    <td>
+                                        <span class="badge @GetStatusBadgeClass(Enum.Parse<PaymentStatus>(payment.Status))">
+                                            @payment.Status
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <a asp-controller="PaymentHistory"
+                                           asp-action="Details"
+                                           asp-route-id="@payment.Id"
+                                           class="btn btn-sm btn-info"
+                                           onclick="return confirmAccess('@payment.Status')">Details</a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="row">
+                    <div class="col">
+                        <nav aria-label="Page navigation">
+                            <ul class="pagination">
+                                @for (int i = 1; i <= Model.PagingInfo.TotalPages; i++)
+                                {
+                                    <li class="page-item @(i == Model.PagingInfo.CurrentPage ? "active" : "")">
+                                        <a class="page-link"
+                                           asp-action="MyPayments"
+                                           asp-route-page="@i">@i</a>
+                                    </li>
+                                }
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            }
+            else
+            {
+                <div class="alert alert-info">
+                    No payment history found.
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+@functions {
+
+    string GetStatusBadgeClass(PaymentStatus status)
+    {
+        return status switch
+        {
+            PaymentStatus.Completed => "bg-success",
+            PaymentStatus.Failed => "bg-danger",
+            PaymentStatus.Refunded => "bg-warning",
+            _ => "bg-secondary",
+        };
+    }
+}
+@section Scripts {
+    <script>
+        function confirmAccess(status) {
+            if (status === "Failed") {
+                return confirm("This payment failed. Do you want to view details?");
+            }
+            return true;
+        }
+    </script>
+}

@@ -1,0 +1,59 @@
+﻿@model PSHP_Membership_Portal.Models.ViewModels.InitiatePaymentViewModel
+
+@* <div class="card">
+    <div class="card-header">
+        <h3>Make Payment</h3>
+    </div>
+    <div class="card-body">
+        <form asp-action="Initiate" method="post">
+            <div class="form-group">
+                <label asp-for="Amount"></label>
+                <input asp-for="Amount" class="form-control" />
+                <span asp-validation-for="Amount" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mt-3">
+                <button type="submit" class="btn btn-primary">Proceed to Payment</button>
+            </div>
+        </form>
+    </div>
+</div> *@
+
+<div class="container mt-4">
+    <div class="card">
+        <div class="card-header bg-primary text-white">
+            <h3>Initiate Membership Payment</h3>
+        </div>
+        <div class="card-body">
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <label class="form-label">Application ID:</label>
+                    <p class="form-control-plaintext">@Model.ApplicationId</p>
+                </div>
+                <div class="col-md-6">
+                    <label class="form-label">Member Name:</label>
+                    <p class="form-control-plaintext">@Model.FullName</p>
+                </div>
+            </div>
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <label class="form-label">Membership Fee:</label>
+                    <p class="form-control-plaintext">Rs. @Model.MembershipFee.ToString("N0")</p>
+                </div>
+            </div>
+
+            <form asp-action="InitiatePayment" asp-controller="Payment" method="post">
+                @Html.AntiForgeryToken()
+                <input type="hidden" name="applicationId" value="@Model.ApplicationId.ToString()" />
+                <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                    <button type="submit" class="btn btn-primary me-md-2">
+                        <i class="fas fa-credit-card"></i> Proceed to Payment
+                    </button>
+                    <a asp-controller="Dashboard" asp-action="Index" class="btn btn-secondary">
+                        <i class="fas fa-times"></i> Cancel
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

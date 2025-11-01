@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "PSHP_Membership_Portal.Controllers.PaymentApiController",
+    "Method": "Callback",
+    "RelativePath": "PaymentApi/Callback",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "username",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "password",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "csvinvoicoids",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

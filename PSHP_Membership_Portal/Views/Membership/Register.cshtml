@@ -1,0 +1,251 @@
+﻿@model PSHP_Membership_Portal.Models.ViewModels.MemberRegisterViewModel
+@{
+    ViewData["Title"] = "PSHP Membership Registration";
+    Layout = "_CoreUILayout";
+    Layout = "_Layout"; // Make sure this points to your AdminLTE layout file
+}
+
+<div class="content-wrapper" style="margin-left:0% !important;">
+    <section class="content-header">
+        <div class="container-fluid">
+            <div class="row mb-2">
+                <div class="col-sm-6">
+                    <h1>@ViewData["Title"]</h1>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <dsection class="content" style="margin-left: 0%">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card card-primary">
+                        <div class="card-header">
+                            <h3 class="card-title">Member Information</h3>
+                        </div>
+                        <form asp-action="Register" method="post" id="registrationForm">
+                            <div class="card-body">
+                                <div class="row">
+                                    <!-- Personal Information -->
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label asp-for="Name">Full Name</label>
+                                            <input asp-for="Name" type="text" class="form-control" placeholder="Enter full name">
+                                            <span asp-validation-for="Name" class="text-danger"></span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label asp-for="Age">Age</label>
+                                            <input asp-for="Age" type="number" class="form-control" min="18" max="99" placeholder="Enter age">
+                                            <span asp-validation-for="Age" class="text-danger"></span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label asp-for="Gender">Gender</label>
+                                            <select asp-for="Gender" asp-items="Model.Genders" class="form-control select2" style="width: 100%;">
+                                                <option value="">-- Select Gender --</option>
+                                            </select>
+                                            <span asp-validation-for="Gender" class="text-danger"></span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label asp-for="City">City</label>
+                                            <input asp-for="City" type="text" class="form-control" placeholder="Enter city">
+                                            <span asp-validation-for="City" class="text-danger"></span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label asp-for="Phone">Phone Number</label>
+                                            <input asp-for="Phone" type="tel" class="form-control" placeholder="Enter phone number">
+                                            <span asp-validation-for="Phone" class="text-danger"></span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="form-group">
+                                            <label asp-for="Email">Email Address</label>
+                                            <input asp-for="Email" type="email" class="form-control" placeholder="Enter email">
+                                            <span asp-validation-for="Email" class="text-danger"></span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Status Selection -->
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <div class="form-group">
+                                            <label asp-for="Status">Member Status</label>
+                                            <select asp-for="Status" asp-items="Model.Statuses" class="form-control select2" style="width: 100%;" onchange="toggleMemberFields(this.value)">
+                                                <option value="">-- Select Status --</option>
+                                            </select>
+                                            <span asp-validation-for="Status" class="text-danger"></span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Pharmacist Fields (Conditional) -->
+                                <div id="pharmacistFields" style="display: none;">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label asp-for="EmploymentStatus">Employment Status</label>
+                                                <select asp-for="EmploymentStatus" asp-items="Model.EmploymentStatuses" class="form-control select2" style="width: 100%;">
+                                                    <option value="">-- Select Employment Status --</option>
+                                                </select>
+                                                <span asp-validation-for="EmploymentStatus" class="text-danger"></span>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label asp-for="PharmacySector">Pharmacy Sector</label>
+                                                <select asp-for="PharmacySector" asp-items="Model.PharmacySectors" class="form-control select2" style="width: 100%;">
+                                                    <option value="">-- Select Pharmacy Sector --</option>
+                                                </select>
+                                                <span asp-validation-for="PharmacySector" class="text-danger"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Student Fields (Conditional) -->
+                                <div id="studentFields" style="display: none;">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label asp-for="ExpectedGraduationYear">Expected Graduation Year</label>
+                                                <input asp-for="ExpectedGraduationYear" type="number" class="form-control" min="@DateTime.Now.Year" max="@(DateTime.Now.Year + 10)" placeholder="Enter graduation year">
+                                                <span asp-validation-for="ExpectedGraduationYear" class="text-danger"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Consent Checkbox -->
+                                <div class="form-group">
+                                    <div class="custom-control custom-checkbox">
+                                        <input asp-for="ConsentForUpdates" type="checkbox" class="custom-control-input" id="consentCheck">
+                                        <label class="custom-control-label" for="consentCheck">
+                                            I consent to receive updates about CE sessions, webinars, and conferences from PSHP
+                                        </label>
+                                    </div>
+                                    <span asp-validation-for="ConsentForUpdates" class="text-danger"></span>
+                                </div>
+                            </div>
+
+                            <div class="card-footer">
+                                <button type="submit" class="btn btn-primary">Register</button>
+                                <button type="reset" class="btn btn-default float-right">Clear Form</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </dsection>
+</div>
+
+@section Scripts {
+    <!-- AdminLTE for Select2 -->
+    <script>
+        $(function () {
+            // Initialize Select2 Elements
+            $('.select2').select2();
+
+            // Initialize form validation
+            $('#registrationForm').validate({
+                rules: {
+                    Name: "required",
+                    Age: {
+                        required: true,
+                        min: 18
+                    },
+                    Gender: "required",
+                    City: "required",
+                    Phone: "required",
+                    Email: {
+                        required: true,
+                        email: true
+                    },
+                    Status: "required"
+                },
+                messages: {
+                    Name: "Please enter your full name",
+                    Age: {
+                        required: "Please enter your age",
+                        min: "You must be at least 18 years old"
+                    },
+                    Gender: "Please select your gender",
+                    City: "Please enter your city",
+                    Phone: "Please enter your phone number",
+                    Email: {
+                        required: "Please enter your email address",
+                        email: "Please enter a valid email address"
+                    },
+                    Status: "Please select your member status"
+                },
+                errorElement: 'span',
+                errorPlacement: function (error, element) {
+                    error.addClass('invalid-feedback');
+                    element.closest('.form-group').append(error);
+                },
+                highlight: function (element, errorClass, validClass) {
+                    $(element).addClass('is-invalid');
+                },
+                unhighlight: function (element, errorClass, validClass) {
+                    $(element).removeClass('is-invalid');
+                }
+            });
+
+            // Initialize field visibility
+            toggleMemberFields($('#Status').val());
+        });
+
+        function toggleMemberFields(status) {
+            if (status === "Pharmacist") {
+                $('#pharmacistFields').show();
+                $('#studentFields').hide();
+
+                // Make pharmacist fields required
+                $('#EmploymentStatus').rules('add', 'required');
+                $('#PharmacySector').rules('add', 'required');
+
+                // Remove student validation
+                $('#ExpectedGraduationYear').rules('remove');
+            }
+            else if (status === "Student") {
+                $('#pharmacistFields').hide();
+                $('#studentFields').show();
+
+                // Make student field required
+                $('#ExpectedGraduationYear').rules('add', {
+                    required: true,
+                    min: @DateTime.Now.Year,
+                    max: @(DateTime.Now.Year + 10)
+                        });
+
+                // Remove pharmacist validation
+                $('#EmploymentStatus').rules('remove');
+                $('#PharmacySector').rules('remove');
+            }
+            else {
+                $('#pharmacistFields').hide();
+                $('#studentFields').hide();
+
+                // Remove all conditional validation
+                $('#EmploymentStatus').rules('remove');
+                $('#PharmacySector').rules('remove');
+                $('#ExpectedGraduationYear').rules('remove');
+            }
+        }
+    </script>
+}

@@ -1,0 +1,18 @@
+﻿<script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+<script>
+$.validator.addMethod("passwordStrength", function(value, element) {
+    return this.optional(element) ||
+        /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^\da-zA-Z]).{8,}$/.test(value);
+}, "Password must contain at least 8 characters including uppercase, lowercase, number and special character");
+
+$(function() {
+    $("form").validate({
+        rules: {
+            NewPassword: {
+                passwordStrength: true
+            }
+        }
+    });
+});
+</script>

@@ -1,0 +1,15 @@
+﻿@{
+    ViewData["Title"] = "Registration Error";
+}
+
+<div class="alert alert-danger">
+    <h2><i class="fas fa-exclamation-triangle"></i> Registration Issue</h2>
+    <p>@TempData["ErrorMessage"]</p>
+    <p>Please try again later or contact support at support@pshp.org.</p>
+
+    <div class="mt-3">
+        <a asp-action="Register" class="btn btn-primary">
+            <i class="fas fa-arrow-left"></i> Back to Registration
+        </a>
+    </div>
+</div>

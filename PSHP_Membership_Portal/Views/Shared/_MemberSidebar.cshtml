@@ -1,0 +1,40 @@
+﻿
+<div class="position-sticky pt-3" >
+    <div class="text-center ">
+        <img src="~/images/pshp-logo.png" alt="PSHP Logo" class="img-fluid" style="max-height: 50px;">
+    </div>
+
+    <ul class="nav flex-column">
+        <li class="nav-item" >
+            <a class="nav-link active" href="@Url.Action("Index", "Dashboard")">
+                <i class="fas fa-tachometer-alt"></i> Dashboard
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="@Url.Action("Profile", "Account")">
+                <i class="fas fa-user"></i> My Profile
+            </a>
+        </li>
+@*         <li class="nav-item">
+            <a class="nav-link" href="@Url.Action("initiate", "Payment")">
+                <i class="fas fa-credit-card"></i> Payments
+            </a>
+        </li> *@
+
+        <li class="nav-item">
+            <a class="nav-link" href="@Url.Action("ChangePassword", "Account")">
+                <i class="fas fa-calendar-alt"></i> Change Password
+            </a>
+        </li>
+@*         <li class="nav-item">
+            <a class="nav-link" href="@Url.Action("Index", "CE")">
+                <i class="fas fa-graduation-cap"></i> Continuing Education
+            </a>
+        </li> *@
+        <li class="nav-item mt-3">
+            <a class="nav-link text-danger" href="@Url.Action("Logout", "Account")">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </a>
+        </li>
+    </ul>
+</div>

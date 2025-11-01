@@ -1,0 +1,833 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\obj\\Release\\net8.0\\scopedcss\\projectbundle\\PSHP_Membership_Portal.bundle.scp.css",
+      "PackagePath": "staticwebassets\\PSHP_Membership_Portal.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-grid.css",
+      "PackagePath": "staticwebassets\\css\\coreui-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-grid.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-grid.min.css",
+      "PackagePath": "staticwebassets\\css\\coreui-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-grid.min.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-grid.rtl.css",
+      "PackagePath": "staticwebassets\\css\\coreui-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\coreui-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-reboot.css",
+      "PackagePath": "staticwebassets\\css\\coreui-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-reboot.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-reboot.min.css",
+      "PackagePath": "staticwebassets\\css\\coreui-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\css\\coreui-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\coreui-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-utilities.css",
+      "PackagePath": "staticwebassets\\css\\coreui-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-utilities.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-utilities.min.css",
+      "PackagePath": "staticwebassets\\css\\coreui-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\css\\coreui-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\coreui-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui.css",
+      "PackagePath": "staticwebassets\\css\\coreui.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui.min.css",
+      "PackagePath": "staticwebassets\\css\\coreui.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui.min.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui.rtl.css",
+      "PackagePath": "staticwebassets\\css\\coreui.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\coreui.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\coreui.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\coreui.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\themes\\bootstrap\\bootstrap.css",
+      "PackagePath": "staticwebassets\\css\\themes\\bootstrap\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\themes\\bootstrap\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\css\\themes\\bootstrap\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\themes\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\themes\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\themes\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\themes\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\themes\\bootstrap\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\css\\themes\\bootstrap\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\themes\\bootstrap\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\themes\\bootstrap\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\themes\\bootstrap\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\themes\\bootstrap\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\css\\themes\\bootstrap\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\themes\\bootstrap\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\images\\pshp-logo.png",
+      "PackagePath": "staticwebassets\\images\\pshp-logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\coreui.bundle.js",
+      "PackagePath": "staticwebassets\\js\\coreui.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\coreui.bundle.js.map",
+      "PackagePath": "staticwebassets\\js\\coreui.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\coreui.bundle.min.js",
+      "PackagePath": "staticwebassets\\js\\coreui.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\coreui.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\js\\coreui.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\coreui.esm.js",
+      "PackagePath": "staticwebassets\\js\\coreui.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\coreui.esm.js.map",
+      "PackagePath": "staticwebassets\\js\\coreui.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\coreui.esm.min.js",
+      "PackagePath": "staticwebassets\\js\\coreui.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\coreui.esm.min.js.map",
+      "PackagePath": "staticwebassets\\js\\coreui.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\coreui.js",
+      "PackagePath": "staticwebassets\\js\\coreui.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\coreui.js.map",
+      "PackagePath": "staticwebassets\\js\\coreui.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\coreui.min.js",
+      "PackagePath": "staticwebassets\\js\\coreui.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\coreui.min.js.map",
+      "PackagePath": "staticwebassets\\js\\coreui.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\adminlte.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\adminlte.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\adminlte.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\adminlte.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\adminlte.min.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\adminlte.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\adminlte.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\adminlte.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.components.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.components.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.components.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.components.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.components.min.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.components.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.components.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.components.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.core.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.core.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.core.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.core.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.core.min.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.core.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.core.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.core.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.extra-components.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.extra-components.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.extra-components.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.extra-components.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.extra-components.min.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.extra-components.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.extra-components.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.extra-components.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.light.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.light.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.light.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.light.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.light.min.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.light.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.light.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.light.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.pages.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.pages.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.pages.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.pages.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.pages.min.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.pages.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.pages.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.pages.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.plugins.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.plugins.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.plugins.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.plugins.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.plugins.min.css",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.plugins.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\css\\alt\\adminlte.plugins.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\css\\alt\\adminlte.plugins.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\AdminLTELogo.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\AdminLTELogo.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\avatar.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\avatar.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\avatar2.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\avatar2.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\avatar3.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\avatar3.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\avatar4.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\avatar4.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\avatar5.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\avatar5.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\boxed-bg.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\boxed-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\boxed-bg.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\boxed-bg.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\credit\\american-express.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\credit\\american-express.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\credit\\cirrus.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\credit\\cirrus.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\credit\\mastercard.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\credit\\mastercard.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\credit\\paypal.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\credit\\paypal.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\credit\\paypal2.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\credit\\paypal2.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\credit\\visa.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\credit\\visa.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\default-150x150.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\default-150x150.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\icons.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\icons.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\photo1.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\photo1.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\photo2.png",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\photo2.png"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\photo3.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\photo3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\photo4.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\photo4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\prod-1.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\prod-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\prod-2.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\prod-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\prod-3.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\prod-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\prod-4.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\prod-4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\prod-5.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\prod-5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\user1-128x128.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\user1-128x128.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\user2-160x160.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\user2-160x160.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\user3-128x128.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\user3-128x128.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\user4-128x128.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\user4-128x128.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\user5-128x128.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\user5-128x128.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\user6-128x128.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\user6-128x128.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\user7-128x128.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\user7-128x128.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\img\\user8-128x128.jpg",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\img\\user8-128x128.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\js\\adminlte.js",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\js\\adminlte.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\js\\adminlte.js.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\js\\adminlte.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\js\\adminlte.min.js",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\js\\adminlte.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\js\\adminlte.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\js\\adminlte.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\js\\demo.js",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\js\\demo.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\js\\demo.min.js",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\js\\demo.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\js\\pages\\dashboard.js",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\js\\pages\\dashboard.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\js\\pages\\dashboard.min.js",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\js\\pages\\dashboard.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\js\\pages\\dashboard2.js",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\js\\pages\\dashboard2.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\js\\pages\\dashboard2.min.js",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\js\\pages\\dashboard2.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\js\\pages\\dashboard3.js",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\js\\pages\\dashboard3.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\admin-lte\\js\\pages\\dashboard3.min.js",
+      "PackagePath": "staticwebassets\\lib\\admin-lte\\js\\pages\\dashboard3.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\foolproof-validation\\mvcfoolproof.core.js",
+      "PackagePath": "staticwebassets\\lib\\foolproof-validation\\mvcfoolproof.core.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\foolproof-validation\\mvcfoolproof.jquery.validation.js",
+      "PackagePath": "staticwebassets\\lib\\foolproof-validation\\mvcfoolproof.jquery.validation.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\foolproof-validation\\mvcfoolproof.msajax.validation.js",
+      "PackagePath": "staticwebassets\\lib\\foolproof-validation\\mvcfoolproof.msajax.validation.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\foolproof-validation\\mvcfoolproof.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\foolproof-validation\\mvcfoolproof.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Nimrah.Bano\\source\\repos\\PSHP_Membership_Portal\\PSHP_Membership_Portal\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.PSHP_Membership_Portal.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.build.PSHP_Membership_Portal.props",
+      "PackagePath": "build\\PSHP_Membership_Portal.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.PSHP_Membership_Portal.props",
+      "PackagePath": "buildMultiTargeting\\PSHP_Membership_Portal.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildTransitive.PSHP_Membership_Portal.props",
+      "PackagePath": "buildTransitive\\PSHP_Membership_Portal.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>@ViewData["Title"] - PSHP Portal</title>
+
+    <!-- CoreUI CSS -->
+    <link rel="stylesheet" href="~/css/coreui.min.css">
+
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="~/css/site.css">
+    @await RenderSectionAsync("Styles", required: false)
+</head>
+<body class="c-app">
+    <div class="c-sidebar c-sidebar-dark c-sidebar-fixed" id="sidebar">
+        <div class="c-sidebar-brand">
+            <img class="c-sidebar-brand-full" src="~/images/pshp-logo.png" height="46" alt="PSHP Logo">
+            <img class="c-sidebar-brand-minimized" src="~/images/pshp-icon.png" height="46" alt="PSHP Icon">
+        </div>
+
+        <ul class="c-sidebar-nav">
+            <li class="c-sidebar-nav-item">
+                <a class="c-sidebar-nav-link" asp-controller="Home" asp-action="Index">
+                    <i class="c-sidebar-nav-icon cil-home"></i> Dashboard
+                </a>
+            </li>
+            <li class="c-sidebar-nav-item">
+                <a class="c-sidebar-nav-link" asp-controller="Membership" asp-action="Register">
+                    <i class="c-sidebar-nav-icon cil-user-follow"></i> Register
+                </a>
+            </li>
+            <!-- Add more menu items as needed -->
+        </ul>
+        <button class="c-sidebar-minimizer c-class-toggler" type="button" data-target="_parent" data-class="c-sidebar-minimized"></button>
+    </div>
+
+    <div class="c-wrapper">
+        <header class="c-header c-header-light c-header-fixed">
+            <button class="c-header-toggler c-class-toggler d-lg-none" type="button" data-target="#sidebar" data-class="c-sidebar-show">
+                <i class="cil-menu"></i>
+            </button>
+
+            <ul class="c-header-nav ml-auto">
+                <partial name="_LoginPartial" />
+            </ul>
+        </header>
+
+        <div class="c-body">
+            <main class="c-main">
+                <div class="container-fluid">
+                    @RenderBody()
+                </div>
+            </main>
+
+            <footer class="c-footer">
+                <div>© @DateTime.Now.Year - Pakistan Society of Health-System Pharmacists</div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- CoreUI and plugins -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/@@coreui/coreui/dist/js/coreui.bundle.min.js"></script>
+    <!-- Custom scripts -->
+    <script src="~/js/site.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

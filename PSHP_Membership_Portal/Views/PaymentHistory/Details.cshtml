@@ -1,0 +1,85 @@
+﻿@using PSHP_Membership_Portal.Models.Payment
+@model PSHP_Membership_Portal.Models.ViewModels.PaymentDetailsViewModel
+
+<div class="container mt-4">
+    <div class="card">
+        <div class="card-header bg-primary text-white">
+            <h3>Payment Details</h3>
+        </div>
+        <div class="card-body">
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <h4>Payment Information</h4>
+                    <dl class="row">
+                        <dt class="col-sm-4">Order Number:</dt>
+                        <dd class="col-sm-8">@Model.Payment.OrderNumber</dd>
+
+                        <dt class="col-sm-4">Transaction ID:</dt>
+                        <dd class="col-sm-8">@Model.Payment.PayProId</dd>
+
+                        <dt class="col-sm-4">Amount:</dt>
+                        <dd class="col-sm-8">Rs. @Model.Payment.Amount.ToString("N0")</dd>
+
+                        <dt class="col-sm-4">Status:</dt>
+                        <dd class="col-sm-8">
+                            <span class="badge @GetStatusBadgeClass(Enum.Parse<PaymentStatus>(@Model.Payment.Status))">
+                                @Model.Payment.Status
+                            </span>
+                        </dd>
+
+@*                         <dt class="col-sm-4">Date:</dt>
+                        <dd class="col-sm-8">@Model.Payment.CreatedDate.ToString("f")</dd> *@
+
+                        @if (Model.Payment.PaymentDate.HasValue)
+                        {
+                            <dt class="col-sm-4">Payment Date:</dt>
+                            <dd class="col-sm-8">@Model.Payment.PaymentDate.Value.ToString("f")</dd>
+                        }
+
+                        @if (!string.IsNullOrEmpty(Model.Payment.PaymentMethod))
+                        {
+                            <dt class="col-sm-4">Method:</dt>
+                            <dd class="col-sm-8">@Model.Payment.PaymentMethod</dd>
+                        }
+                    </dl>
+                </div>
+
+                @if (Model.Application != null)
+                {
+                    <div class="col-md-6">
+                        <h4>Membership Information</h4>
+                        <dl class="row">
+                            <dt class="col-sm-4">Membership #:</dt>
+                            <dd class="col-sm-8">@Model.Application.UserId</dd>
+
+                            <dt class="col-sm-4">Name:</dt>
+                            <dd class="col-sm-8">@Model.Application.Name</dd>
+
+                            <dt class="col-sm-4">Email:</dt>
+                            <dd class="col-sm-8">@Model.Application.Email</dd>
+                        </dl>
+                    </div>
+                }
+            </div>
+
+            <div class="row">
+                <div class="col">
+                    <a asp-action="MyPayments" class="btn btn-secondary">Back to List</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@functions {
+    string GetStatusBadgeClass(PaymentStatus status)
+    {
+        return status switch
+        {
+            PaymentStatus.Completed => "bg-success",
+            PaymentStatus.Failed => "bg-danger",
+            PaymentStatus.Refunded => "bg-warning",
+            _ => "bg-secondary",
+        };
+    }
+}

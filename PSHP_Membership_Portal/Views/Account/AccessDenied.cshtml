@@ -1,0 +1,16 @@
+﻿@{
+    ViewData["Title"] = "Access Denied";
+}
+
+<div class="container mt-5">
+    <div class="alert alert-danger">
+        <h2>@ViewData["Title"]</h2>
+        <p>@ViewData["ErrorMessage"]</p>
+
+        @if (!string.IsNullOrEmpty(ViewData["ReturnUrl"] as string))
+        {
+            <a href="@ViewData["ReturnUrl"]" class="btn btn-primary">Go Back</a>
+        }
+        <a href="/" class="btn btn-secondary">Go Home</a>
+    </div>
+</div>
